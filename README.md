@@ -5,8 +5,8 @@
 </div>
 
 ## 🌐 Links
-- **Live Demo (Vercel):** [INSERT DEPLOYMENT LINK HERE]
-- **GitHub Repository:** [INSERT GITHUB LINK HERE]
+- **Live Demo (Vercel):  https://study-sync-cyan.vercel.app/
+- **GitHub Repository:**  https://github.com/sirat-hub/Study-sync
 
 ---
 
